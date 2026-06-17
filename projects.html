@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Haitham Abdoun</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #ffffff; color: #0f172a; font-family: 'Inter', sans-serif; }
+        a { text-decoration: none; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 64px; position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid #f1f5f9; }
+        .nav-logo { font-size: 20px; font-weight: 800; }
+        .nav-links { display: flex; gap: 36px; }
+        .nav-links a { color: #64748b; font-size: 15px; font-weight: 500; }
+        .nav-links a:hover, .nav-links a.active { color: #2563EB; }
+        .nav-cta { background: #2563EB; color: white; padding: 11px 24px; border-radius: 8px; font-weight: 600; font-size: 14px; }
+
+        .page-header { padding: 64px; text-align: center; }
+        .page-label { font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #2563EB; margin-bottom: 12px; }
+        .page-title { font-size: 48px; font-weight: 900; letter-spacing: -2px; }
+        .page-sub { color: #64748b; font-size: 16px; margin-top: 16px; max-width: 500px; margin-left: auto; margin-right: auto; }
+
+        .projects-list { max-width: 1100px; margin: 0 auto; padding: 0 64px 100px; display: flex; flex-direction: column; gap: 32px; }
+        .project-row { border: 1px solid #f1f5f9; border-radius: 24px; padding: 40px; display: grid; grid-template-columns: 80px 1fr auto; gap: 32px; align-items: start; transition: all 0.3s; }
+        .project-row:hover { border-color: #2563EB; box-shadow: 0 12px 32px rgba(37,99,235,0.08); }
+        .proj-icon { width: 64px; height: 64px; background: #eff6ff; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 30px; }
+        .proj-name { font-size: 24px; font-weight: 800; margin-bottom: 10px; }
+        .proj-desc { color: #64748b; font-size: 15px; line-height: 1.8; margin-bottom: 16px; }
+        .proj-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+        .proj-tag { background: #f8fafc; color: #64748b; font-size: 12px; font-weight: 500; padding: 5px 14px; border-radius: 20px; border: 1px solid #f1f5f9; }
+        .proj-features { display: flex; flex-direction: column; gap: 6px; }
+        .proj-feature { font-size: 13px; color: #475569; display: flex; align-items: center; gap: 8px; }
+        .proj-feature::before { content: '✓'; color: #2563EB; font-weight: 700; }
+        .proj-link { background: #2563EB; color: white; padding: 12px 24px; border-radius: 10px; font-weight: 600; font-size: 14px; white-space: nowrap; }
+        .proj-link:hover { background: #1d4ed8; }
+
+        footer { background: #0f172a; border-top: 1px solid #1e293b; padding: 24px 64px; display: flex; justify-content: space-between; align-items: center; }
+        footer p { color: #475569; font-size: 13px; }
+        footer a { color: #2563EB; font-weight: 600; font-size: 13px; }
+
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .animate { opacity: 0; }
+        .animated { animation: fadeUp 0.6s ease forwards; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-logo">Haitham Abdoun</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="credentials.html">About</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="services.html">Services</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+        <a href="index.html#contact" class="nav-cta">Let's talk</a>
+    </nav>
+
+    <div class="page-header">
+        <div class="page-label">PORTFOLIO</div>
+        <div class="page-title">My Projects</div>
+        <p class="page-sub">A collection of full-stack applications I've built, from healthcare AI systems to booking platforms.</p>
+    </div>
+
+    <div class="projects-list">
+
+        <div class="project-row animate">
+            <div class="proj-icon">🏥</div>
+            <div>
+                <div class="proj-name">Nino — Pediatric Healthcare App</div>
+                <p class="proj-desc">A comprehensive mobile healthcare application supporting Parent, Doctor, and Admin roles. Includes 5 integrated AI models for cry detection, fetal brain analysis, lab result OCR, a medical chatbot, and disease expert systems.</p>
+                <div class="proj-tags">
+                    <span class="proj-tag">Flutter</span><span class="proj-tag">Supabase</span><span class="proj-tag">Firebase</span><span class="proj-tag">Flask</span><span class="proj-tag">Python</span><span class="proj-tag">AI/ML</span>
+                </div>
+                <div class="proj-features">
+                    <div class="proj-feature">Cry detection via ESP32 + MFCC + Logistic Regression (95.97% accuracy)</div>
+                    <div class="proj-feature">Fetal brain classification using MobileNetV2 (99.25% accuracy)</div>
+                    <div class="proj-feature">OCR lab analyzer with Tesseract + OpenCV</div>
+                    <div class="proj-feature">Bilingual expert systems for Pneumonia, Rickets & Meningitis</div>
+                </div>
+            </div>
+            <a href="https://github.com/abdounhaitham/nino-app" target="_blank" class="proj-link">View on GitHub →</a>
+        </div>
+
+        <div class="project-row animate">
+            <div class="proj-icon">📅</div>
+            <div>
+                <div class="proj-name">ClinicBook — Appointment Booking System</div>
+                <p class="proj-desc">A full-stack clinic booking platform with role-based dashboards for patients, doctors, and admins. Built with Laravel and styled with a professional medical theme.</p>
+                <div class="proj-tags">
+                    <span class="proj-tag">Laravel</span><span class="proj-tag">PHP</span><span class="proj-tag">Tailwind CSS</span><span class="proj-tag">SQLite</span><span class="proj-tag">Blade</span>
+                </div>
+                <div class="proj-features">
+                    <div class="proj-feature">Real-time appointment slot conflict detection</div>
+                    <div class="proj-feature">Role-based access control (Patient, Doctor, Admin)</div>
+                    <div class="proj-feature">Cancel/confirm workflow for pending & confirmed appointments</div>
+                    <div class="proj-feature">Admin panel to assign doctor roles</div>
+                </div>
+            </div>
+            <a href="https://github.com/abdounhaitham/clinic-booking" target="_blank" class="proj-link">View on GitHub →</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Haitham Abdoun</p>
+        <a href="index.html">← Back to Home</a>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, i) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => entry.target.classList.add('animated'), i * 150);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.animate').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>
