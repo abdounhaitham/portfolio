@@ -1,129 +1,371 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services | Haitham Abdoun</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { background: #ffffff; color: #0f172a; font-family: 'Inter', sans-serif; }
-        a { text-decoration: none; }
-        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 64px; position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid #f1f5f9; }
-        .nav-logo { font-size: 20px; font-weight: 800; }
-        .nav-links { display: flex; gap: 36px; }
-        .nav-links a { color: #64748b; font-size: 15px; font-weight: 500; }
-        .nav-links a:hover, .nav-links a.active { color: #2563EB; }
-        .nav-cta { background: #2563EB; color: white; padding: 11px 24px; border-radius: 8px; font-weight: 600; font-size: 14px; }
-
-        .page-header { padding: 64px; text-align: center; }
-        .page-label { font-size: 12px; font-weight: 700; letter-spacing: 2px; color: #2563EB; margin-bottom: 12px; }
-        .page-title { font-size: 48px; font-weight: 900; letter-spacing: -2px; }
-        .page-sub { color: #64748b; font-size: 16px; margin-top: 16px; max-width: 500px; margin-left: auto; margin-right: auto; }
-
-        .services-list { max-width: 1000px; margin: 0 auto; padding: 0 64px 100px; display: flex; flex-direction: column; gap: 24px; }
-        .service-row { border: 1px solid #f1f5f9; border-radius: 24px; padding: 40px; display: grid; grid-template-columns: 72px 1fr; gap: 28px; align-items: start; transition: all 0.3s; }
-        .service-row:hover { border-color: #2563EB; box-shadow: 0 12px 32px rgba(37,99,235,0.08); }
-        .service-icon { width: 60px; height: 60px; background: #eff6ff; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 28px; }
-        .service-name { font-size: 22px; font-weight: 800; margin-bottom: 10px; }
-        .service-desc { color: #64748b; font-size: 15px; line-height: 1.8; margin-bottom: 16px; }
-        .service-tags { display: flex; gap: 8px; flex-wrap: wrap; }
-        .service-tag { background: #f8fafc; color: #64748b; font-size: 12px; font-weight: 500; padding: 5px 14px; border-radius: 20px; border: 1px solid #f1f5f9; }
-
-        .cta-box { background: #0f172a; border-radius: 24px; padding: 56px; text-align: center; max-width: 1000px; margin: 0 auto 100px; }
-        .cta-title { color: white; font-size: 30px; font-weight: 800; letter-spacing: -1px; margin-bottom: 12px; }
-        .cta-sub { color: #94a3b8; font-size: 15px; margin-bottom: 28px; }
-        .cta-btn { background: #2563EB; color: white; padding: 14px 32px; border-radius: 10px; font-weight: 600; font-size: 15px; }
-        .cta-btn:hover { background: #1d4ed8; }
-
-        footer { background: #0f172a; border-top: 1px solid #1e293b; padding: 24px 64px; display: flex; justify-content: space-between; align-items: center; }
-        footer p { color: #475569; font-size: 13px; }
-        footer a { color: #2563EB; font-weight: 600; font-size: 13px; }
-
-        @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-        .animate { opacity: 0; }
-        .animated { animation: fadeUp 0.6s ease forwards; }
-    </style>
 </head>
 <body>
 
-    <nav>
-        <a href="index.html" class="nav-logo">Haitham Abdoun</a>
-        <div class="nav-links">
+<header class="header">
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            Haitham<span>.</span>
+        </a>
+
+        <button class="menu-btn">
+            ☰
+        </button>
+
+        <div class="nav-menu">
             <a href="index.html">Home</a>
-            <a href="credentials.html">About</a>
+            <a href="about.html">About</a>
             <a href="projects.html">Projects</a>
-            <a href="services.html" class="active">Services</a>
+            <a href="services.html">Services</a>
             <a href="index.html#contact">Contact</a>
         </div>
-        <a href="index.html#contact" class="nav-cta">Let's talk</a>
+
     </nav>
+</header>
 
-    <div class="page-header">
-        <div class="page-label">WHAT I OFFER</div>
-        <div class="page-title">Services</div>
-        <p class="page-sub">I help bring ideas to life through clean, scalable code across web and mobile platforms.</p>
-    </div>
+<!-- HERO -->
 
-    <div class="services-list">
+<section class="section">
 
-        <div class="service-row animate">
-            <div class="service-icon">🌐</div>
-            <div>
-                <div class="service-name">Web Development</div>
-                <p class="service-desc">I build responsive, fast, and scalable websites and web applications using modern frameworks. From simple landing pages to complex booking systems with role-based dashboards.</p>
-                <div class="service-tags">
-                    <span class="service-tag">Laravel</span><span class="service-tag">PHP</span><span class="service-tag">JavaScript</span><span class="service-tag">HTML/CSS</span><span class="service-tag">MySQL</span>
-                </div>
+    <div class="container">
+
+        <div class="section-header fade-up">
+
+            <div class="section-label">
+                SERVICES
             </div>
-        </div>
 
-        <div class="service-row animate">
-            <div class="service-icon">📱</div>
-            <div>
-                <div class="service-name">Mobile Development</div>
-                <p class="service-desc">Cross-platform mobile applications built with Flutter, integrated with cloud backends like Firebase and Supabase. From healthcare apps with AI features to simple utility apps.</p>
-                <div class="service-tags">
-                    <span class="service-tag">Flutter</span><span class="service-tag">Dart</span><span class="service-tag">Firebase</span><span class="service-tag">Supabase</span><span class="service-tag">Android</span>
-                </div>
-            </div>
-        </div>
+            <h1 class="section-title">
+                What I Can Build For You
+            </h1>
 
-        <div class="service-row animate">
-            <div class="service-icon">⚙️</div>
-            <div>
-                <div class="service-name">Backend Development</div>
-                <p class="service-desc">Building robust APIs, database architecture, and server-side logic. Experience with REST APIs, authentication systems, and integrating AI/ML models into production backends.</p>
-                <div class="service-tags">
-                    <span class="service-tag">Node.js</span><span class="service-tag">Java Spring Boot</span><span class="service-tag">Flask</span><span class="service-tag">Python</span><span class="service-tag">SQL</span>
-                </div>
-            </div>
+            <p class="section-subtitle">
+                From modern web applications and mobile apps to scalable
+                backend systems and AI-powered solutions.
+            </p>
+
         </div>
 
     </div>
 
-    <div class="cta-box animate">
-        <div class="cta-title">Have a project in mind?</div>
-        <div class="cta-sub">Let's discuss how I can help bring your idea to life.</div>
-        <a href="mailto:abdounhaitham@gmail.com" class="cta-btn">Get in Touch</a>
+</section>
+
+<!-- SERVICES GRID -->
+
+<section class="section" style="padding-top:0;">
+
+    <div class="container">
+
+        <div class="services-grid">
+
+            <!-- SERVICE 1 -->
+
+            <div class="card fade-up">
+
+                <div class="service-icon">
+                    🌐
+                </div>
+
+                <h3 class="service-title">
+                    Full Stack Web Development
+                </h3>
+
+                <p class="service-desc">
+                    Modern, responsive web applications built with
+                    Laravel, PHP, JavaScript, and modern frontend
+                    technologies.
+                </p>
+
+                <div class="tags" style="margin-top:20px;">
+                    <span class="tag">Laravel</span>
+                    <span class="tag">PHP</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">REST APIs</span>
+                </div>
+
+            </div>
+
+            <!-- SERVICE 2 -->
+
+            <div class="card fade-up">
+
+                <div class="service-icon">
+                    📱
+                </div>
+
+                <h3 class="service-title">
+                    Mobile App Development
+                </h3>
+
+                <p class="service-desc">
+                    Cross-platform Flutter applications with modern UI,
+                    cloud integration, authentication, and scalable
+                    backend connectivity.
+                </p>
+
+                <div class="tags" style="margin-top:20px;">
+                    <span class="tag">Flutter</span>
+                    <span class="tag">Dart</span>
+                    <span class="tag">Firebase</span>
+                    <span class="tag">Supabase</span>
+                    <span class="tag">Android</span>
+                </div>
+
+            </div>
+
+            <!-- SERVICE 3 -->
+
+            <div class="card fade-up">
+
+                <div class="service-icon">
+                    ⚙️
+                </div>
+
+                <h3 class="service-title">
+                    Backend Development
+                </h3>
+
+                <p class="service-desc">
+                    Secure APIs, authentication systems,
+                    database architecture, business logic,
+                    and scalable backend solutions.
+                </p>
+
+                <div class="tags" style="margin-top:20px;">
+                    <span class="tag">Spring Boot</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">Flask</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">APIs</span>
+                </div>
+
+            </div>
+
+            <!-- SERVICE 4 -->
+
+            <div class="card fade-up">
+
+                <div class="service-icon">
+                    🤖
+                </div>
+
+                <h3 class="service-title">
+                    AI & Machine Learning
+                </h3>
+
+                <p class="service-desc">
+                    AI-powered applications including computer vision,
+                    OCR systems, prediction models,
+                    chatbots, and intelligent automation.
+                </p>
+
+                <div class="tags" style="margin-top:20px;">
+                    <span class="tag">Python</span>
+                    <span class="tag">TensorFlow</span>
+                    <span class="tag">OpenCV</span>
+                    <span class="tag">ML</span>
+                </div>
+
+            </div>
+
+            <!-- SERVICE 5 -->
+
+            <div class="card fade-up">
+
+                <div class="service-icon">
+                    🗄️
+                </div>
+
+                <h3 class="service-title">
+                    Database Design
+                </h3>
+
+                <p class="service-desc">
+                    Well-structured database systems optimized
+                    for performance, scalability, and maintainability.
+                </p>
+
+                <div class="tags" style="margin-top:20px;">
+                    <span class="tag">MySQL</span>
+                    <span class="tag">SQLite</span>
+                    <span class="tag">Supabase</span>
+                    <span class="tag">Database Design</span>
+                </div>
+
+            </div>
+
+            <!-- SERVICE 6 -->
+
+            <div class="card fade-up">
+
+                <div class="service-icon">
+                    🚀
+                </div>
+
+                <h3 class="service-title">
+                    Deployment & Support
+                </h3>
+
+                <p class="service-desc">
+                    Application deployment, optimization,
+                    maintenance, bug fixing, and ongoing
+                    technical support.
+                </p>
+
+                <div class="tags" style="margin-top:20px;">
+                    <span class="tag">Railway</span>
+                    <span class="tag">Firebase</span>
+                    <span class="tag">Cloud</span>
+                    <span class="tag">Maintenance</span>
+                </div>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <footer>
-        <p>© 2026 Haitham Abdoun</p>
-        <a href="index.html">← Back to Home</a>
-    </footer>
+</section>
 
-    <script>
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry, i) => {
-                if (entry.isIntersecting) {
-                    setTimeout(() => entry.target.classList.add('animated'), i * 150);
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1 });
-        document.querySelectorAll('.animate').forEach(el => observer.observe(el));
-    </script>
+<!-- PROCESS -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-header fade-up">
+
+            <div class="section-label">
+                WORKFLOW
+            </div>
+
+            <h2 class="section-title">
+                How I Work
+            </h2>
+
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="card fade-up">
+                <h3 style="margin-bottom:15px;">1. Discovery</h3>
+                <p class="service-desc">
+                    Understanding requirements, goals,
+                    and technical challenges.
+                </p>
+            </div>
+
+            <div class="card fade-up">
+                <h3 style="margin-bottom:15px;">2. Planning</h3>
+                <p class="service-desc">
+                    Designing architecture, workflows,
+                    and development roadmap.
+                </p>
+            </div>
+
+            <div class="card fade-up">
+                <h3 style="margin-bottom:15px;">3. Development</h3>
+                <p class="service-desc">
+                    Building clean, scalable,
+                    and maintainable solutions.
+                </p>
+            </div>
+
+            <div class="card fade-up">
+                <h3 style="margin-bottom:15px;">4. Launch</h3>
+                <p class="service-desc">
+                    Testing, deployment,
+                    optimization, and support.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="cta fade-up">
+
+            <h2>
+                Ready to Start Your Project?
+            </h2>
+
+            <p>
+                Let's discuss your idea and turn it into
+                a high-quality product.
+            </p>
+
+            <a
+                href="mailto:abdounhaitham@gmail.com"
+                class="btn btn-primary"
+            >
+                Contact Me
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="container footer-content">
+
+        <p>
+            © 2026 Haitham Abdoun. All Rights Reserved.
+        </p>
+
+        <div class="footer-links">
+
+            <a
+                href="https://github.com/abdounhaitham"
+                target="_blank"
+            >
+                GitHub
+            </a>
+
+            <a
+                href="https://www.linkedin.com/in/haitham-abdoun-5555543a8/"
+                target="_blank"
+            >
+                LinkedIn
+            </a>
+
+            <a
+                href="mailto:abdounhaitham@gmail.com"
+            >
+                Email
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="app.js"></script>
 
 </body>
 </html>
+```
